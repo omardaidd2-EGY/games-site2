@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaming Hub 🎮</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Tajawal", Arial, sans-serif;
+    }
+
+    body {
+      background: #121212;
+      color: #fff;
+    }
+
+    header {
+      background: #1f1f1f;
+      padding: 20px;
+      text-align: center;
+      font-size: 2em;
+      font-weight: bold;
+      color: #00ff88;
+      letter-spacing: 2px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+
+    .container {
+      width: 90%;
+      margin: auto;
+      padding: 20px 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .game-card {
+      background: #1f1f1f;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .game-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    }
+
+    .game-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .game-info {
+      padding: 15px;
+      text-align: center;
+    }
+
+    .game-info h3 {
+      color: #00ff88;
+      margin-bottom: 10px;
+      font-size: 1.2em;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 15px;
+      background: #00ff88;
+      color: #121212;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #00cc6a;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #1f1f1f;
+      margin-top: 20px;
+      color: #aaa;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+<header>🎮 Gaming Hub 🎮</header>
+
+<div class="container">
+  <div class="game-card">
+    <img src="https://via.placeholder.com/300x180?text=Game+1" alt="Game 1">
+    <div class="game-info">
+      <h3>لعبة 1</h3>
+      <a href="https://html5.gamedistribution.com/71b0c83e5f2949a38aebb7e89a5f6805/" class="btn" target="_blank">العب الآن</a>
+    </div>
+  </div>
+
+  <div class="game-card">
+    <img src="https://via.placeholder.com/300x180?text=Game+2" alt="Game 2">
+    <div class="game-info">
+      <h3>لعبة 2</h3>
+      <a href="https://html5.gamedistribution.com/9b84b68a73ba43739a37b28e2c8f51f2/" class="btn" target="_blank">العب الآن</a>
+    </div>
+  </div>
+
+  <div class="game-card">
+    <img src="https://via.placeholder.com/300x180?text=Game+3" alt="Game 3">
+    <div class="game-info">
+      <h3>لعبة 3</h3>
+      <a href="#" class="btn">العب الآن</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  © 2025 Gaming Hub | جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
